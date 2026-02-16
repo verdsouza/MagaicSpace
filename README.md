@@ -1,39 +1,33 @@
----
-title: MagaicSpace
-emoji: 🏃
-colorFrom: red
-colorTo: indigo
-sdk: gradio
-sdk_version: 5.49.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: The Only Best Media Processor
----
+# MagaicSpace Media Processor Pro 🎬
 
-# 🎬 MagaicSpace GPU Media Processor
+A professional MagaicSpace media processing tool for enhancing images and videos with GPU acceleration. This Next.js landing page integrates with Hugging Face spaces to provide advanced media processing capabilities.
 
-A powerful media processing tool that uses GPU acceleration to apply various filters to images and videos.
+![Media Processor Pro](public/og-image.jpg)
 
-## Features
+## 🚀 Features
 
-- **GPU Acceleration** - Automatic CUDA detection with CPU fallback
-- **8 Filter Types** - Cinematic, Vintage, Film Noir, Modern, and more
-- **Adaptive Processing** - Smart chunking for large files (100MB+)
-- **Batch Processing** - Process multiple files at once
-- **URL Support** - Download and process from web URLs
-- **Real-time Previews** - Instant previews before processing
+- **AI-Powered Filters**: 8 professional filters including cinematic, vintage, modern, and 3D pop-out effects
+- **Batch Processing**: Process multiple images and videos simultaneously
+- **GPU Acceleration**: Leverage CUDA support for faster processing
+- **Multiple Formats**: Support for all major image and video formats
+- **4K Resolution**: Process media up to 4K resolution
+- **URL Processing**: Direct URL processing for images
+- **SEO Optimized**: Fully optimized for search engines
+- **Google Ads Ready**: Integrated AdSense support
+- **Mobile Responsive**: Works perfectly on all devices
 
-## Supported Formats
+## 🛠️ Tech Stack
 
-- **Images**: JPG, JPEG, PNG, BMP
-- **Videos**: MP4, MOV, AVI
+- **Framework**: Next.js 13.5.6
+- **Frontend**: React 18.2.0
+- **Styling**: CSS3 with responsive design
+- **Deployment**: Vercel (recommended)
+- **Ads**: Google AdSense
+- **Media Processing**: Hugging Face Spaces integration
 
-## Hardware Requirements
+## 📦 Installation
 
-- GPU recommended for best performance
-- CPU fallback available
-- Minimum 2GB RAM
-
-
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd media-processor-landing
